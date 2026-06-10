@@ -1,0 +1,16 @@
+[
+  {
+    "id": "87b54b70-0adc-48a4-b797-e7dbb28cf748",
+    "name": "jitu",
+    "email": "xyz@gmail.com",
+    "passwordHash": "$2b$12$y3q43zCXm7AlfxJwOLIEP.g0e8v6dW7lDLT8sQkGN4kXc5iXmvltW",
+    "createdAt": "2026-04-14T16:48:30.221Z"
+  },
+  {
+    "id": "ae808dc0-f8a9-4185-bf8d-841ca5df48fc",
+    "name": "Jitu",
+    "email": "abc@gmail.com",
+    "passwordHash": "$2b$12$z7HItOY4iOoz9oPSgdqe6OvMu/B1gpusLFKhvMnvLwoLuF2vCI032",
+    "createdAt": "2026-04-14T17:00:08.376Z"
+  }
+]
